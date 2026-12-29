@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Fee">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#079B55"/><stop offset="1" stop-color="#04542F"/></linearGradient></defs>
+<rect x="2" y="2" width="96" height="96" rx="22" fill="url(#g)"/>
+<polyline points="30,24 70,24 70,76 62,70 54,76 46,70 38,76 30,70" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40" y1="38" x2="60" y2="38" stroke="#F7931E" stroke-width="4" stroke-linecap="round"/>
+<line x1="40" y1="50" x2="60" y2="50" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+<line x1="40" y1="62" x2="52" y2="62" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

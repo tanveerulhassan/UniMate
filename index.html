@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UniMate — University of Layyah Chat Assistant</title>
+<script>/* Theme before paint: saved choice wins, else system preference */
+(function(){var t=null;try{t=JSON.parse(localStorage.getItem("unimate-theme"))}catch(e){}
+ if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+ document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;})();</script>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="app">
+ <aside class="sidebar" id="sidebar">
+  <div class="brand"><img class="brand-logo theme-logo" src="assets/logo-final-light.svg" data-light="assets/logo-final-light.svg" data-dark="assets/logo-final-dark.svg" alt="UniMate — University of Layyah Chat Assistant"></div>
+  <nav id="nav">
+   <button data-view="chat" class="active"><img class="nav-icon" src="assets/icons/chat.svg" alt=""><span>Chat Assistant</span></button>
+   <button data-view="dashboard"><img class="nav-icon" src="assets/icons/dashboard.svg" alt=""><span>Dashboard</span></button>
+   <button data-view="lab"><img class="nav-icon" src="assets/icons/dsa-lab.svg" alt=""><span>DSA Lab</span></button>
+   <button data-view="kb"><img class="nav-icon" src="assets/icons/notes-library.svg" alt=""><span>Knowledge Base</span></button>
+   <button data-view="roadmap"><img class="nav-icon" src="assets/icons/study-roadmap.svg" alt=""><span>Study Roadmap</span></button>
+   <button data-view="tools"><img class="nav-icon" src="assets/icons/student-tools.svg" alt=""><span>Student Tools</span></button>
+   <button data-view="library"><img class="nav-icon" src="assets/icons/notes-library.svg" alt=""><span>Notes Library</span></button>
+   <button data-view="uni"><img class="nav-icon" src="assets/icons/university-info.svg" alt=""><span>University Info</span></button>
+   <button data-view="about"><img class="nav-icon" src="assets/icons/presenter-profile.svg" alt=""><span>About Project</span></button>
+  </nav>
+  <div class="side-note"><strong>Real problem</strong><p>Students wait in lines for fees, timetable, admission and exam answers. UniMate answers instantly — in English &amp; Roman Urdu.</p></div>
+  <div class="side-presenter"><img src="assets/presenter.svg" alt="Tanveer Ul Hassan"><div><small>Presented by</small><strong>Tanveer Ul Hassan</strong></div></div>
+  <button class="ghost" id="collapseBtn">⇤ Collapse</button>
+ </aside>
+ <main>
+  <header class="topbar"><button class="icon" id="menuBtn">☰</button><div><h2 id="viewTitle">Chat Assistant</h2><p id="viewSub">Ask in English or Roman Urdu — fees, admission, timetable, exams…</p></div><span class="pill green">● Online</span><button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark mode"><span class="ts-icon" aria-hidden="true">☀️</span><span class="ts-track" aria-hidden="true"><span class="ts-thumb"></span></span><span class="ts-icon" aria-hidden="true">🌙</span><span class="ts-label" id="themeLabel">Light</span></button></header>
+
+  <section class="view active" id="view-chat">
+   <div class="chat-layout">
+    <div class="card chat-card">
+     <div class="chat-head"><img class="chat-logo theme-logo" src="assets/logo-final-light.svg" data-light="assets/logo-final-light.svg" data-dark="assets/logo-final-dark.svg" alt="UniMate logo"><div><strong>UniMate</strong><small>University helpdesk assistant</small></div>
+      <div class="spacer"></div><button class="btn small ghost" id="undoBtn">↩ Undo question</button><button class="btn small ghost" id="clearBtn">Clear</button></div>
+     <div class="topics" id="topicChips"></div>
+     <div class="messages" id="messages" aria-live="polite"></div>
+     <div class="chips" id="quickChips"></div>
+     <form class="composer" id="composer"><input id="chatInput" maxlength="300" placeholder="Type your question… e.g. When are semester fees due?" autocomplete="off"><button class="btn primary" type="submit">Send ➤</button></form>
+    </div>
+    <aside class="card dsa-panel">
+     <h3><img class="ui-icon" src="assets/icons/settings.svg" alt=""> Live DSA Panel</h3><p class="muted">Structures updating as you chat</p>
+     <div id="livePanel"></div>
+    </aside>
+   </div>
+  </section>
+
+  <section class="view" id="view-dashboard"><div id="dashboard"></div></section>
+  <section class="view" id="view-lab"><div id="lab"></div></section>
+  <section class="view" id="view-kb"><div id="kb"></div></section>
+  <section class="view" id="view-roadmap"><div id="roadmap"></div></section>
+  <section class="view" id="view-tools"><div id="tools"></div></section>
+  <section class="view" id="view-library"><div id="library"></div></section>
+  <section class="view" id="view-uni"><div id="uni"></div></section>
+  <section class="view" id="view-about"><div id="about"></div></section>
+ </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
